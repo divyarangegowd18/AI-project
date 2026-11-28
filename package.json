@@ -1,8 +1,10 @@
 {
-  "name": "agriguard-crop-health-tech",
+  "name": "agriguard-api",
   "version": "1.0.0",
   "private": true,
-  "description": "AgriGuard crop health app with Gemini API integration",
-  "scripts": { "install-server": "npm --prefix server install", "start": "npm --prefix server start", "dev": "npm --prefix server run dev" },
-  "engines": { "node": ">=20" }
+  "description": "Secure Gemini API proxy for AgriGuard crop diagnosis",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"cors": "^2.8.5", "dotenv": "^16.4.7", "express": "^4.21.2"}
 }
