@@ -1,0 +1,8 @@
+{
+  "name": "agriguard-crop-health-tech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AgriGuard crop health app with Gemini API integration",
+  "scripts": { "install-server": "npm --prefix server install", "start": "npm --prefix server start", "dev": "npm --prefix server run dev" },
+  "engines": { "node": ">=20" }
+}
